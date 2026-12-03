@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify | Student Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Learnify</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#resources">Resources</a>
+        <a href="#tutorials">Tutorials</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<main id="home">
+
+    <section class="hero">
+        <div class="hero-text">
+            <p class="tag">YOUR LEARNING JOURNEY</p>
+            <h1>Learn Today.<br>Lead Tomorrow.</h1>
+            <p>
+                Explore educational resources, improve your skills
+                and discover something new every day.
+            </p>
+            <a href="#courses" class="btn">Explore Courses →</a>
+        </div>
+
+        <figure class="hero-image">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80"
+                 alt="Books and study materials on a table">
+            <figcaption>Your next chapter starts here.</figcaption>
+        </figure>
+    </section>
+
+    <section id="courses" class="section">
+        <div class="section-heading">
+            <p class="tag">EXPLORE</p>
+            <h2>Popular Learning Courses</h2>
+            <p>Choose a subject and start learning.</p>
+        </div>
+
+        <div class="course-grid">
+
+            <article class="course-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80"
+                     alt="Laptop used for web development">
+                <div class="card-content">
+                    <span class="category">Technology</span>
+                    <h3>Web Development</h3>
+                    <p>Learn HTML, CSS and create beautiful websites.</p>
+                    <a href="#resources">Explore Resources →</a>
+                </div>
+            </article>
+
+            <article class="course-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80"
+                     alt="Computer programming and coding">
+                <div class="card-content">
+                    <span class="category">Programming</span>
+                    <h3>Computer Science</h3>
+                    <p>Understand programming concepts and logic.</p>
+                    <a href="#resources">Explore Resources →</a>
+                </div>
+            </article>
+
+            <article class="course-card">
+                <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=600&q=80"
+                     alt="Books and notebooks for studying">
+                <div class="card-content">
+                    <span class="category">Academic</span>
+                    <h3>Study Skills</h3>
+                    <p>Develop better learning and exam preparation habits.</p>
+                    <a href="#resources">Explore Resources →</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="resources" class="section resource-layout">
+
+        <div class="resource-main">
+            <p class="tag">LEARNING MATERIALS</p>
+            <h2>Study Resources</h2>
+            <p>Helpful materials to support your academic journey.</p>
+
+            <div class="resource-list">
+                <article class="resource-item">
+                    <div class="resource-icon"></div>
+                    <div>
+                        <h3>Lecture Notes</h3>
+                        <p>Organized notes for different subjects.</p>
+                    </div>
+                    <a href="https://www.khanacademy.org/" target="_blank">Visit →</a>
+                </article>
+
+                <article class="resource-item">
+                    <div class="resource-icon"></div>
+                    <div>
+                        <h3>Video Tutorials</h3>
+                        <p>Learn concepts through educational videos.</p>
+                    </div>
+                    <a href="https://www.youtube.com/education" target="_blank">Visit →</a>
+                </article>
+
+                <article class="resource-item">
+                    <div class="resource-icon"></div>
+                    <div>
+                        <h3>Practice Exercises</h3>
+                        <p>Test your understanding with exercises.</p>
+                    </div>
+                    <a href="https://www.w3schools.com/" target="_blank">Visit →</a>
+                </article>
+            </div>
+        </div>
+
+        <aside class="sidebar">
+            <h3>Announcements</h3>
+            <div class="announcement">
+                <span>DEC 05</span>
+                <p>New learning materials are available this week.</p>
+            </div>
+            <div class="announcement">
+                <span>DEC 08</span>
+                <p>Remember to complete your weekly practice tasks.</p>
+            </div>
+
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#tutorials">Learning Tutorials</a></li>
+                <li><a href="#courses">Available Courses</a></li>
+                <li><a href="#about">About Learnify</a></li>
+            </ul>
+        </aside>
+
+    </section>
+
+    <section id="tutorials" class="section media-section">
+        <div class="section-heading">
+            <p class="tag">MULTIMEDIA LEARNING</p>
+            <h2>Learn Through Media</h2>
+            <p>Explore video and audio learning materials.</p>
+        </div>
+
+        <div class="media-grid">
+            <article class="media-card">
+                <h3> HTML Introduction</h3>
+                <video controls poster="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80">
+                    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+                <p>Video demonstration using an HTML5 video player.</p>
+            </article>
+
+            <article class="media-card">
+                <h3>Audio Learning</h3>
+                <audio controls>
+                    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                    Your browser does not support audio.
+                </audio>
+                <p>Listen to an audio sample using HTML5 audio controls.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2>Learning Never Stops</h2>
+        <p>
+            Learnify is a student learning platform designed to make
+            educational resources accessible, organized and enjoyable.
+        </p>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div>
+        <h3>Learnify</h3>
+        <p>Your companion for academic success.</p>
+    </div>
+
+    <div>
+        <p>Quick Navigation</p>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#resources">Resources</a>
+    </div>
+
+    <p class="copyright">© 2026 Learnify | Student Learning Resource Platform</p>
+</footer>
+
+</body>
+</html>
